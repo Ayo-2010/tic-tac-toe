@@ -2,6 +2,14 @@
 
 Play tic tac toe against the computer or a friend.
 
+## Screenshots
+
+### Homepage
+![Homepage](./assets/screenshots/homepage.png)
+
+### Mobile view
+![Mobile view](./assets/screenshots/mobile.png)
+
 ## Features
 
 - Three computer difficulties, including an unbeatable one
